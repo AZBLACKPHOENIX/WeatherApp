@@ -10,11 +10,6 @@ type suggestions = {
     displayName: string;
 }
 
-type HistoryItem = {
-    displayName: string;
-    lat?: number;
-    ion?: number;
-}
 
 const WeatherAppUI: React.FC = () => {
 
@@ -23,11 +18,9 @@ const WeatherAppUI: React.FC = () => {
     let currenthour = currentdate.getHours()
     let greetings = ""
     const API = "c4508afb9d48ed332fc7c3b7328efdce"
-    let cityname = ""
-
+ 
     const [city, setCity] = useState('')
     const [weather, setWeather] = useState<any>(null)
-    const [forecast, setForecats] = useState([])
     const [history, sethistory] = useState<string[]>([])
     const [suggestions, setsuggestions] = useState<suggestions[]>([])
     const [hourlyForecast, setHourlyForecast] = useState<any[]>([]);
